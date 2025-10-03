@@ -1,0 +1,807 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head><script src="../static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Inspection Services - Professional Building Inspections</title>
+    <meta name="description" content="Professional construction inspection services for residential and commercial buildings. Expert technical inspections with modern equipment and certified engineers.">
+    <meta property="og:title" content="Construction Inspection Services - Professional Building Inspections">
+    <meta property="og:description" content="Professional construction inspection services for residential and commercial buildings. Expert technical inspections with modern equipment and certified engineers.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <script src="../3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="../css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="../ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0E7B6B',
+                        secondary: '#F9F4EC'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        'DEFAULT': '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        
+        :root {
+            --cream: #F9F4EC;
+            --emerald: #0E7B6B;
+        }
+        
+        body {
+            background-color: var(--cream);
+        }
+        
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=Modern%20construction%20site%20with%20professional%20engineers%20inspecting%20building%20structure%2C%20clean%20architectural%20background%20with%20natural%20lighting%2C%20professional%20atmosphere%2C%20cream%20colored%20elements%20in%20the%20left%20side%20blending%20naturally%20with%20construction%20environment&width=1400&height=800&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .floating-buttons {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .floating-btn {
+            width: 3.5rem;
+            height: 3.5rem;
+            background: rgba(14, 123, 107, 0.9);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(14, 123, 107, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .floating-btn:hover {
+            background: rgba(14, 123, 107, 1);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(14, 123, 107, 0.4);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .accordion-item {
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .accordion-content.active {
+            max-height: 200px;
+        }
+        
+        @media (max-width: 768px) {
+            .floating-buttons {
+                bottom: 1rem;
+                right: 1rem;
+            }
+            
+            .floating-btn {
+                width: 3rem;
+                height: 3rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-secondary">
+    <header class="bg-white/95 backdrop-blur-sm shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <img src="https://readdy.ai/api/search-image?query=Construction%20inspection%20logo%20with%20buildings%20and%20clock%20elements%2C%20professional%20design%20on%20cream%20background%2C%20emerald%20green%20accents%2C%20clean%20minimalist%20style&width=120&height=60&seq=logo001&orientation=landscape" alt="Construction Inspection Services" class="h-12 w-auto">
+                    </div>
+                </div>
+                
+                <nav class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#services" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="#equipment" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Equipment</a>
+                        <a href="#calculator" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Calculator</a>
+                        <a href="#faq" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">FAQ</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </nav>
+                
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-btn bg-gray-50 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary">
+                        <div class="w-6 h-6 flex items-center justify-center">
+                            <i class="ri-menu-line ri-lg"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="#services" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#equipment" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Equipment</a>
+                <a href="#calculator" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Calculator</a>
+                <a href="#faq" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">FAQ</a>
+                <a href="#contact" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <section class="hero-bg min-h-screen flex items-center relative">
+            <div class="absolute inset-0 bg-gradient-to-r from-secondary/95 via-secondary/80 to-transparent"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="max-w-2xl">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                        Professional Construction Inspections
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
+                        Expert technical inspections for residential and commercial buildings. Ensure safety, compliance, and quality with our certified engineering team.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#calculator" class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors text-center whitespace-nowrap">
+                            Get Quote Calculator
+                        </a>
+                        <a href="#contact" class="border-2 border-primary text-primary px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary hover:text-white transition-colors text-center whitespace-nowrap">
+                            Contact Expert
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Inspection Services</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">Comprehensive construction inspection services delivered by certified professionals with cutting-edge technology</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-building-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Structural Inspections</h3>
+                        <p class="text-gray-600 mb-6">Comprehensive structural analysis including foundation, framing, and load-bearing elements assessment for safety compliance.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Foundation Assessment</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Framing Analysis</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Load Calculations</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-flashlight-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Electrical Systems</h3>
+                        <p class="text-gray-600 mb-6">Complete electrical system evaluation including wiring, panels, outlets, and safety compliance verification.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Wiring Assessment</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Panel Inspection</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Code Compliance</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-drop-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Plumbing Systems</h3>
+                        <p class="text-gray-600 mb-6">Thorough plumbing inspection covering water supply, drainage, fixtures, and pressure testing for optimal performance.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Water Supply Lines</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Drainage Systems</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Pressure Testing</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-temp-cold-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">HVAC Systems</h3>
+                        <p class="text-gray-600 mb-6">Complete heating, ventilation, and air conditioning system evaluation for efficiency and proper installation.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>System Performance</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Ductwork Inspection</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Energy Efficiency</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-shield-check-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Safety Compliance</h3>
+                        <p class="text-gray-600 mb-6">Comprehensive safety assessment ensuring all construction meets local building codes and safety regulations.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Building Code Review</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Safety Standards</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Compliance Certification</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg border border-gray-100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ri-file-text-line ri-2x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Detailed Reports</h3>
+                        <p class="text-gray-600 mb-6">Comprehensive inspection reports with detailed findings, recommendations, and photographic documentation.</p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Detailed Analysis</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Photo Documentation</li>
+                            <li class="flex items-center"><i class="ri-check-line text-primary mr-2"></i>Recommendations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipment" class="py-20 bg-secondary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Professional Equipment</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">State-of-the-art inspection equipment ensuring accurate and thorough assessments</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20thermal%20imaging%20camera%20for%20building%20inspection%2C%20modern%20handheld%20device%20on%20clean%20white%20background%2C%20high-tech%20construction%20equipment&width=300&height=200&seq=equip001&orientation=landscape" alt="Thermal Imaging" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Thermal Imaging</h3>
+                        <p class="text-gray-600 text-sm">Advanced thermal cameras for detecting heat loss, moisture, and electrical issues</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20moisture%20meter%20for%20construction%20inspection%2C%20digital%20handheld%20device%20on%20clean%20white%20background%2C%20precision%20measurement%20tool&width=300&height=200&seq=equip002&orientation=landscape" alt="Moisture Detection" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Moisture Detection</h3>
+                        <p class="text-gray-600 text-sm">Precision moisture meters for identifying water damage and humidity issues</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20electrical%20testing%20multimeter%20for%20building%20inspection%2C%20digital%20measurement%20device%20on%20clean%20white%20background%2C%20construction%20safety%20equipment&width=300&height=200&seq=equip003&orientation=landscape" alt="Electrical Testing" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Electrical Testing</h3>
+                        <p class="text-gray-600 text-sm">Comprehensive electrical testing equipment for safety and compliance verification</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-lg text-center">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20structural%20analysis%20equipment%20for%20building%20inspection%2C%20laser%20measurement%20device%20on%20clean%20white%20background%2C%20precision%20construction%20tool&width=300&height=200&seq=equip004&orientation=landscape" alt="Structural Analysis" class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Structural Analysis</h3>
+                        <p class="text-gray-600 text-sm">Advanced tools for measuring structural integrity and load-bearing capacity</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Who We Serve</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">Professional inspection services tailored for various clients in the construction industry</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-home-line ri-3x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Homeowners</h3>
+                        <p class="text-gray-600">Pre-purchase inspections, renovation assessments, and maintenance evaluations for residential properties</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-building-2-line ri-3x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Developers</h3>
+                        <p class="text-gray-600">Quality assurance inspections, progress monitoring, and final completion assessments for development projects</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="ri-briefcase-line ri-3x text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Commercial</h3>
+                        <p class="text-gray-600">Commercial building inspections, compliance verification, and safety assessments for business properties</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculator" class="py-20 bg-secondary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Inspection Cost Calculator</h2>
+                    <p class="text-xl text-gray-600">Get an instant estimate for your construction inspection needs</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Property Type</label>
+                            <select id="propertyType" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="residential">Residential Property</option>
+                                <option value="commercial">Commercial Building</option>
+                                <option value="industrial">Industrial Facility</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Property Size (sqm)</label>
+                            <input type="number" id="propertySize" placeholder="Enter size in square meters" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Inspection Type</label>
+                            <select id="inspectionType" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="basic">Basic Inspection</option>
+                                <option value="comprehensive">Comprehensive Inspection</option>
+                                <option value="specialized">Specialized Systems</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Urgency</label>
+                            <select id="urgency" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option value="standard">Standard (5-7 days)</option>
+                                <option value="priority">Priority (2-3 days)</option>
+                                <option value="emergency">Emergency (24 hours)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button id="calculateBtn" class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+                            Calculate Cost
+                        </button>
+                    </div>
+                    
+                    <div id="calculatorResult" class="mt-8 p-6 bg-gray-50 rounded-xl hidden">
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">Estimated Cost</h3>
+                            <div class="text-4xl font-bold text-primary mb-4" id="totalCost">0 RON</div>
+                            <p class="text-gray-600 mb-4">This is an estimated cost. Final pricing may vary based on specific requirements.</p>
+                            <a href="#contact" class="bg-primary text-white px-6 py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+                                Request Detailed Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                    <p class="text-xl text-gray-600">Common questions about our construction inspection services</p>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger w-full text-left p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg font-semibold text-gray-900">How long does a typical inspection take?</h3>
+                                <div class="w-6 h-6 flex items-center justify-center">
+                                    <i class="ri-add-line ri-lg accordion-icon"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 pt-0">
+                                <p class="text-gray-600">A standard residential inspection typically takes 2-4 hours, depending on the size and complexity of the property. Commercial inspections may take longer, usually 4-8 hours. We provide detailed timelines during the scheduling process.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-trigger w-full text-left p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg font-semibold text-gray-900">What is included in the inspection report?</h3>
+                                <div class="w-6 h-6 flex items-center justify-center">
+                                    <i class="ri-add-line ri-lg accordion-icon"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 pt-0">
+                                <p class="text-gray-600">Our comprehensive reports include detailed findings for all inspected systems, high-resolution photographs, safety recommendations, code compliance status, and priority rankings for any issues found. Reports are delivered within 24 hours of inspection completion.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-trigger w-full text-left p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg font-semibold text-gray-900">Are your inspectors certified?</h3>
+                                <div class="w-6 h-6 flex items-center justify-center">
+                                    <i class="ri-add-line ri-lg accordion-icon"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 pt-0">
+                                <p class="text-gray-600">Yes, all our inspectors are licensed professional engineers with specialized certifications in construction inspection. They undergo continuous training and maintain current certifications with relevant professional bodies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-trigger w-full text-left p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg font-semibold text-gray-900">Can I attend the inspection?</h3>
+                                <div class="w-6 h-6 flex items-center justify-center">
+                                    <i class="ri-add-line ri-lg accordion-icon"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 pt-0">
+                                <p class="text-gray-600">Absolutely! We encourage clients to attend inspections. This allows you to ask questions, understand findings in real-time, and gain valuable insights about your property. We'll explain our process and findings as we work.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-trigger w-full text-left p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg font-semibold text-gray-900">What happens if issues are found?</h3>
+                                <div class="w-6 h-6 flex items-center justify-center">
+                                    <i class="ri-add-line ri-lg accordion-icon"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="p-6 pt-0">
+                                <p class="text-gray-600">We provide detailed recommendations for addressing any issues found, including priority levels and estimated costs. We can also recommend qualified contractors and provide follow-up inspections to verify repairs have been completed properly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-secondary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get Your Inspection Scheduled</h2>
+                    <p class="text-xl text-gray-600">Contact our expert team to schedule your professional construction inspection</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                                <input type="text" name="name" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                                <input type="email" name="email" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                                <input type="tel" name="phone" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Property Type</label>
+                                <select name="propertyType" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <option value="residential">Residential</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="industrial">Industrial</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Property Address</label>
+                            <input type="text" name="address" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Inspection Requirements</label>
+                            <textarea name="requirements" rows="4" placeholder="Please describe your inspection needs, timeline, and any specific concerns..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+                                Schedule Inspection
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <div class="mt-12 pt-8 border-t border-gray-200">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                            <div>
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-phone-line ri-lg text-primary"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Phone</h3>
+                                <p class="text-gray-600">+40 123 456 789</p>
+                            </div>
+                            
+                            <div>
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-mail-line ri-lg text-primary"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Email</h3>
+                                <p class="text-gray-600">info@constructioninspect.ro</p>
+                            </div>
+                            
+                            <div>
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-time-line ri-lg text-primary"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Hours</h3>
+                                <p class="text-gray-600">Mon-Fri: 8AM-6PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <img src="../api/search-image?query=Construction%20inspection%20logo%20with%20buildings%20and%20clock%20elements%2C%20professional%20design%20on%20dark%20background%2C%20emerald%20green%20accents%2C%20clean%20minimalist%20style&width=120&height=60&seq=logo002&orientation=landscape" alt="Construction Inspection Services" class="h-12 w-auto mb-4">
+                    <p class="text-gray-300 mb-4">Professional construction inspection services ensuring safety, compliance, and quality for residential and commercial properties.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-facebook-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-linkedin-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <div class="w-6 h-6 flex items-center justify-center">
+                                <i class="ri-instagram-fill"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#services" class="hover:text-white transition-colors">Structural Inspections</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Electrical Systems</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Plumbing Systems</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">HVAC Systems</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Construction Inspection Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="tel:+40123456789" class="floating-btn" title="Call Us">
+            <i class="ri-phone-fill ri-lg"></i>
+        </a>
+        <a href="https://wa.me/40123456789?text=Hello, I would like to schedule a construction inspection" class="floating-btn" title="WhatsApp">
+            <i class="ri-whatsapp-fill ri-lg"></i>
+        </a>
+    </div>
+
+    <script id="mobile-menu">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="calculator">
+        document.addEventListener('DOMContentLoaded', function() {
+            const calculateBtn = document.getElementById('calculateBtn');
+            const resultDiv = document.getElementById('calculatorResult');
+            const totalCostEl = document.getElementById('totalCost');
+            
+            calculateBtn.addEventListener('click', function() {
+                const propertyType = document.getElementById('propertyType').value;
+                const propertySize = parseInt(document.getElementById('propertySize').value) || 0;
+                const inspectionType = document.getElementById('inspectionType').value;
+                const urgency = document.getElementById('urgency').value;
+                
+                if (propertySize === 0) {
+                    alert('Please enter a valid property size');
+                    return;
+                }
+                
+                let baseRate = 0;
+                
+                switch (propertyType) {
+                    case 'residential':
+                        baseRate = 15;
+                        break;
+                    case 'commercial':
+                        baseRate = 25;
+                        break;
+                    case 'industrial':
+                        baseRate = 35;
+                        break;
+                }
+                
+                let multiplier = 1;
+                switch (inspectionType) {
+                    case 'basic':
+                        multiplier = 1;
+                        break;
+                    case 'comprehensive':
+                        multiplier = 1.5;
+                        break;
+                    case 'specialized':
+                        multiplier = 2;
+                        break;
+                }
+                
+                let urgencyMultiplier = 1;
+                switch (urgency) {
+                    case 'standard':
+                        urgencyMultiplier = 1;
+                        break;
+                    case 'priority':
+                        urgencyMultiplier = 1.3;
+                        break;
+                    case 'emergency':
+                        urgencyMultiplier = 1.8;
+                        break;
+                }
+                
+                const totalCost = Math.round(propertySize * baseRate * multiplier * urgencyMultiplier);
+                
+                totalCostEl.textContent = `${totalCost.toLocaleString()} RON`;
+                resultDiv.classList.remove('hidden');
+                resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            });
+        });
+    </script>
+
+    <script id="accordion">
+        document.addEventListener('DOMContentLoaded', function() {
+            const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+            
+            accordionTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('.accordion-icon');
+                    
+                    accordionTriggers.forEach(otherTrigger => {
+                        if (otherTrigger !== this) {
+                            const otherContent = otherTrigger.nextElementSibling;
+                            const otherIcon = otherTrigger.querySelector('.accordion-icon');
+                            otherContent.classList.remove('active');
+                            otherIcon.className = 'ri-add-line ri-lg accordion-icon';
+                        }
+                    });
+                    
+                    content.classList.toggle('active');
+                    
+                    if (content.classList.contains('active')) {
+                        icon.className = 'ri-subtract-line ri-lg accordion-icon';
+                    } else {
+                        icon.className = 'ri-add-line ri-lg accordion-icon';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="contact-form">
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = new FormData(this);
+                const data = Object.fromEntries(formData);
+                
+                const subject = `Construction Inspection Request - ${data.propertyType}`;
+                const body = `
+Name: ${data.name}
+Email: ${data.email}
+Phone: ${data.phone}
+Property Type: ${data.propertyType}
+Address: ${data.address}
+Requirements: ${data.requirements}
+                `.trim();
+                
+                const mailtoLink = `mailto:info@constructioninspect.ro?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                window.location.href = mailtoLink;
+            });
+        });
+    </script>
+</html>
